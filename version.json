@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.0/AppMusic-arm64.apk",
-  "sha256": "7cf9fe86089b3f74935183e9fac9db0e9664231d204a09bbd7b7ab308896337d",
-  "changelog": "Descargas con pausa, canciones en Música/App Music, letras sin conexión, favoritos, gestos, cola reordenable, compartir app, actualizador más robusto e icono nuevo"
+  "versionCode": 8,
+  "versionName": "1.5.1",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.1/AppMusic-arm64.apk",
+  "sha256": "8a7ec3fcf64066a930d482f950879594d9ba6b51aeff20f070275e366d62f80d",
+  "changelog": "Búsqueda sin sugerencias encimadas y recientes en burbujas, cierre limpio del reproductor, deslizar entre Descargas y Listas, cola con quitar a la izquierda y jalar para recargar en Inicio"
 }
