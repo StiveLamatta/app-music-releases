@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5.4",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.4/AppMusic-arm64.apk",
-  "sha256": "3e1842ccd9ebb39ec68b8db948937fcd742989953319ebd4a30f5cc19ea0d24f",
-  "changelog": "Pestaña Historial en Biblioteca, aviso Preparando fijo sin mover la barra de progreso, botón X para descartar en barra mini y menú de acciones al mantener presionado sobre cualquier canción"
+  "versionCode": 12,
+  "versionName": "1.5.5",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.5/AppMusic-arm64.apk",
+  "sha256": "ff2fee89205ec737d25ad2467f70d63fddde5d8d4b6af92b8d2b7ef0a794e4b0",
+  "changelog": "No me gusta y No recomendar artista, Tus gustos en Acerca de y aviso de nueva versión al abrir la app"
 }
