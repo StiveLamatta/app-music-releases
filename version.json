@@ -1,8 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.5.11",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.11/AppMusic-arm64.apk",
-  "sha256": "90710a62b4846dd4cb33582f7f609f0e674779cd5bba326d3a6b1d8dd9353dbb",
-  "size": 22607372,
-  "changelog": "APK mucho más liviano: de 85,7 MB a ~22,6 MB (build optimizado con R8, sin FFmpeg). Etiquetado de título, artista, álbum, letra y carátula ahora con código propio (m4a/mp3). Arranque más rápido (build release + perfil de arranque). Se instala sobre la versión anterior."
+  "versionCode": 19,
+  "versionName": "1.5.12",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.12/AppMusic-arm64.apk",
+  "sha256": "b66595b1e3ebc5a95435cd0901a4616cf3b882bb44fd32bb6fab1c8a9179466f",
+  "changelog": "El minirreproductor se mantiene visible en las listas de Inicio. Tocar la canción que ya suena abre el reproductor grande sin reiniciar ni cambiar la cola. Las barras de reproducción y descarga ya se muestran por separado. Código fuente de esta versión incluido (GPL-3.0)."
 }
