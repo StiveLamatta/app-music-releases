@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.5.10",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.10/AppMusic-arm64.apk",
-  "sha256": "af5788708806983cd7d7a723f7a60d044d00b38c4a4a2abf23e53e6db7b981cc",
-  "size": 85786662,
-  "changelog": "Arreglo urgente: la pantalla «Reproduciendo» volvía a mostrarse completa (portada centrada, título, barra, controles y letra). Al tocar una canción en cualquier lista o en Descargas se abre «Reproduciendo». La canción que suena se marca en las listas y en la cola con barras animadas, título en verde y una línea de progreso. Los controles caben en pantallas angostas."
+  "versionCode": 18,
+  "versionName": "1.5.11",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.11/AppMusic-arm64.apk",
+  "sha256": "90710a62b4846dd4cb33582f7f609f0e674779cd5bba326d3a6b1d8dd9353dbb",
+  "size": 22607372,
+  "changelog": "APK mucho más liviano: de 85,7 MB a ~22,6 MB (build optimizado con R8, sin FFmpeg). Etiquetado de título, artista, álbum, letra y carátula ahora con código propio (m4a/mp3). Arranque más rápido (build release + perfil de arranque). Se instala sobre la versión anterior."
 }
