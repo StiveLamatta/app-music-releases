@@ -28,6 +28,15 @@ jobs:
             echo "SHA256 mismatch! expected=$EXPECTED_SHA actual=$ACTUAL_SHA"
             exit 1
           fi
+          SOURCE_SHA=$(jq -r '.sourceSha256 // empty' staging/meta.json)
+          if [ -n "$SOURCE_SHA" ]; then
+            cp staging/AppMusic-source.zip AppMusic-source.zip
+            ACTUAL_SOURCE_SHA=$(sha256sum AppMusic-source.zip | awk '{print $1}')
+            if [ "$SOURCE_SHA" != "$ACTUAL_SOURCE_SHA" ]; then
+              echo "Source ZIP checksum mismatch"
+              exit 1
+            fi
+          fi
           echo "versionCode=$(jq -r '.versionCode' staging/meta.json)" >> "$GITHUB_OUTPUT"
           echo "versionName=$(jq -r '.versionName' staging/meta.json)" >> "$GITHUB_OUTPUT"
           echo "sha256=$ACTUAL_SHA" >> "$GITHUB_OUTPUT"
@@ -40,11 +49,13 @@ jobs:
           TITLE: App Music ${{ steps.meta.outputs.versionName }}
           NOTES: ${{ steps.meta.outputs.changelog }}
         run: |
+          assets=(AppMusic-arm64.apk)
+          if [ -f AppMusic-source.zip ]; then assets+=(AppMusic-source.zip); fi
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" AppMusic-arm64.apk --clobber
+            gh release upload "$TAG" "${assets[@]}" --clobber
             gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" --latest
           else
-            gh release create "$TAG" AppMusic-arm64.apk --title "$TITLE" --notes "$NOTES" --latest
+            gh release create "$TAG" "${assets[@]}" --title "$TITLE" --notes "$NOTES" --latest
           fi
 
       - name: Update version.json on main and clean staging branch
