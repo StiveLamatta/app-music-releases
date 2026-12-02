@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.5.7",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.7/AppMusic-arm64.apk",
-  "sha256": "1c69032d7cd95b2182ee38e333d442deae462294ffe9162056d8288e2bc4df58",
-  "size": 85679584,
-  "changelog": "Descarga de la actualización más rápida (4 conexiones en paralelo y velocidad en pantalla). Al terminar se abre el instalador de Android con su barra «Instalando…». Cola: arrastrar canciones ya no se desordena ni estira la pantalla. Portadas más nítidas en Inicio, Buscar, Detalle, Biblioteca y la barra mini."
+  "versionCode": 15,
+  "versionName": "1.5.8",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.8/AppMusic-arm64.apk",
+  "sha256": "9bb228d6a3f8fd6fe2dff93dc33d8221951f94576e3840d4692e080272024436",
+  "size": 85724336,
+  "changelog": "Inicio infinito con YouTube Music (mixes, listas, álbumes) mezclado con tus gustos y «Prueba algo nuevo». Nueva pantalla Explorar (estados de ánimo y géneros). Abre listas, mixes y álbumes completos con «Más del mismo estilo». Radio automática al terminar la cola (se puede apagar en la cola). 19 géneros nuevos. Letra nueva: píldora bajo la portada y letra expandida centrada y suave. Buscar actualización ya no usa caché."
 }
