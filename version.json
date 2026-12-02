@@ -1,7 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.5",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.5/AppMusic-arm64.apk",
-  "sha256": "ff2fee89205ec737d25ad2467f70d63fddde5d8d4b6af92b8d2b7ef0a794e4b0",
-  "changelog": "No me gusta y No recomendar artista, Tus gustos en Acerca de y aviso de nueva versión al abrir la app"
+  "versionCode": 13,
+  "versionName": "1.5.6",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.6/AppMusic-arm64.apk",
+  "sha256": "50815127fc3bbe5f0d1493f8218e0f952dfe3e1341ec00388357bb55b9dd7c07",
+  "size": 85607120,
+  "changelog": "Géneros que te gustan: elige Pop, Reguetón, Cumbia y más; Inicio te recomienda de esos y siempre deja «Para explorar». Portada en alta calidad en el reproductor, la notificación y las descargas nuevas. Actualizador más claro: progreso de descarga e instalación, sigue aunque salgas de la app, «Toca para terminar de instalar» y reintento sin volver a descargar."
 }
