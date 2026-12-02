@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.5.6",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.6/AppMusic-arm64.apk",
-  "sha256": "50815127fc3bbe5f0d1493f8218e0f952dfe3e1341ec00388357bb55b9dd7c07",
-  "size": 85607120,
-  "changelog": "Géneros que te gustan: elige Pop, Reguetón, Cumbia y más; Inicio te recomienda de esos y siempre deja «Para explorar». Portada en alta calidad en el reproductor, la notificación y las descargas nuevas. Actualizador más claro: progreso de descarga e instalación, sigue aunque salgas de la app, «Toca para terminar de instalar» y reintento sin volver a descargar."
+  "versionCode": 14,
+  "versionName": "1.5.7",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.7/AppMusic-arm64.apk",
+  "sha256": "1c69032d7cd95b2182ee38e333d442deae462294ffe9162056d8288e2bc4df58",
+  "size": 85679584,
+  "changelog": "Descarga de la actualización más rápida (4 conexiones en paralelo y velocidad en pantalla). Al terminar se abre el instalador de Android con su barra «Instalando…». Cola: arrastrar canciones ya no se desordena ni estira la pantalla. Portadas más nítidas en Inicio, Buscar, Detalle, Biblioteca y la barra mini."
 }
