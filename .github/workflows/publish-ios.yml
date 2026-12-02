@@ -32,20 +32,19 @@ jobs:
           echo "versionName=$(jq -r '.versionName' staging-ios/meta.json)" >> "$GITHUB_OUTPUT"
           echo "sha256=$ACTUAL_SHA" >> "$GITHUB_OUTPUT"
           echo "size=$SIZE" >> "$GITHUB_OUTPUT"
-          echo "changelog=$(jq -r '.changelog' staging-ios/meta.json)" >> "$GITHUB_OUTPUT"
+          jq -r '.changelog' staging-ios/meta.json > staging-ios/notes.txt
 
       - name: Publish iOS GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ios-v${{ steps.meta.outputs.versionName }}
           TITLE: App Music iOS ${{ steps.meta.outputs.versionName }}
-          NOTES: ${{ steps.meta.outputs.changelog }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" staging-ios/AppMusic-iOS.ipa --clobber
-            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" --latest=false
+            gh release edit "$TAG" --title "$TITLE" --notes-file staging-ios/notes.txt --latest=false
           else
-            gh release create "$TAG" staging-ios/AppMusic-iOS.ipa --title "$TITLE" --notes "$NOTES" --latest=false
+            gh release create "$TAG" staging-ios/AppMusic-iOS.ipa --title "$TITLE" --notes-file staging-ios/notes.txt --latest=false
           fi
 
       - name: Clean staging branch
