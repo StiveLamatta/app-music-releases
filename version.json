@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.2",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.2/AppMusic-arm64.apk",
-  "sha256": "9fdb0900c46f978334d0bea31eb7cf013dc294a35d268b9bf043c56b4c5211a0",
-  "changelog": "Botón X directo para cancelar descargas al instante y sección «Te puede interesar» con canciones sugeridas en Buscar"
+  "versionCode": 10,
+  "versionName": "1.5.3",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.3/AppMusic-arm64.apk",
+  "sha256": "4bf6f45e63046214026bde412fc8703194f9f0fd311e3d4fad86e7e5d9ba9bbd",
+  "changelog": "Descargas mucho más rápidas (bloques Range en paralelo anti-throttling de YouTube con velocidad en MB/s, portada y letra en paralelo, y hasta 2 descargas simultáneas)"
 }
