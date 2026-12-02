@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.5.8",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.8/AppMusic-arm64.apk",
-  "sha256": "9bb228d6a3f8fd6fe2dff93dc33d8221951f94576e3840d4692e080272024436",
-  "size": 85724336,
-  "changelog": "Inicio infinito con YouTube Music (mixes, listas, álbumes) mezclado con tus gustos y «Prueba algo nuevo». Nueva pantalla Explorar (estados de ánimo y géneros). Abre listas, mixes y álbumes completos con «Más del mismo estilo». Radio automática al terminar la cola (se puede apagar en la cola). 19 géneros nuevos. Letra nueva: píldora bajo la portada y letra expandida centrada y suave. Buscar actualización ya no usa caché."
+  "versionCode": 16,
+  "versionName": "1.5.9",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.9/AppMusic-arm64.apk",
+  "sha256": "ad325b5f18b1f865b1b8d5cdab935188117d795063abae7ab568aa7ca9135995",
+  "size": 85769436,
+  "changelog": "Letra más a tiempo (se adelanta ~280 ms y se actualiza más seguido). Sin el hueco grande al inicio. Con la letra abierta aparecen Descargar, favorito y los controles. Botones −10 s / +10 s, mantener anterior/siguiente para rebobinar o adelantar, y doble toque a los lados de la portada o la letra (aviso −10 s / +10 s). La letra se cierra deslizando a la izquierda. Ajuste opcional de ±0,5 s por canción en el menú de la letra."
 }
