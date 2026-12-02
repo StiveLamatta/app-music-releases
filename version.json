@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.3/AppMusic-arm64.apk",
-  "sha256": "4bf6f45e63046214026bde412fc8703194f9f0fd311e3d4fad86e7e5d9ba9bbd",
-  "changelog": "Descargas mucho más rápidas (bloques Range en paralelo anti-throttling de YouTube con velocidad en MB/s, portada y letra en paralelo, y hasta 2 descargas simultáneas)"
+  "versionCode": 11,
+  "versionName": "1.5.4",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.4/AppMusic-arm64.apk",
+  "sha256": "3e1842ccd9ebb39ec68b8db948937fcd742989953319ebd4a30f5cc19ea0d24f",
+  "changelog": "Pestaña Historial en Biblioteca, aviso Preparando fijo sin mover la barra de progreso, botón X para descartar en barra mini y menú de acciones al mantener presionado sobre cualquier canción"
 }
