@@ -1,0 +1,53 @@
+name: Publish iOS Release
+
+on:
+  push:
+    branches:
+      - publish-ios-staging
+
+permissions:
+  contents: write
+
+jobs:
+  publish-ios:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staging
+        uses: actions/checkout@v4
+        with:
+          ref: publish-ios-staging
+          fetch-depth: 1
+
+      - name: Verify IPA
+        id: meta
+        run: |
+          EXPECTED_SHA=$(jq -r '.sha256' staging-ios/meta.json)
+          ACTUAL_SHA=$(sha256sum staging-ios/AppMusic-iOS.ipa | awk '{print $1}')
+          if [ "$EXPECTED_SHA" != "$ACTUAL_SHA" ]; then
+            echo "SHA256 mismatch! expected=$EXPECTED_SHA actual=$ACTUAL_SHA"
+            exit 1
+          fi
+          SIZE=$(stat -c%s staging-ios/AppMusic-iOS.ipa)
+          echo "buildNumber=$(jq -r '.buildNumber' staging-ios/meta.json)" >> "$GITHUB_OUTPUT"
+          echo "versionName=$(jq -r '.versionName' staging-ios/meta.json)" >> "$GITHUB_OUTPUT"
+          echo "sha256=$ACTUAL_SHA" >> "$GITHUB_OUTPUT"
+          echo "size=$SIZE" >> "$GITHUB_OUTPUT"
+          echo "changelog=$(jq -r '.changelog' staging-ios/meta.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Publish iOS GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ios-v${{ steps.meta.outputs.versionName }}
+          TITLE: App Music iOS ${{ steps.meta.outputs.versionName }}
+          NOTES: ${{ steps.meta.outputs.changelog }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" staging-ios/AppMusic-iOS.ipa --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" --latest=false
+          else
+            gh release create "$TAG" staging-ios/AppMusic-iOS.ipa --title "$TITLE" --notes "$NOTES" --latest=false
+          fi
+
+      - name: Clean staging branch
+        run: |
+          git push origin --delete publish-ios-staging || true

@@ -1,0 +1,8 @@
+{
+  "buildNumber": 1,
+  "versionName": "1.0.0",
+  "ipaUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/ios-v1.0.0/AppMusic-iOS.ipa",
+  "altstoreSourceUrl": "https://raw.githubusercontent.com/StiveLamatta/app-music-releases/main/altstore-source.json",
+  "sha256": "5b0533849610345bec7239c6521a0ff8e781e5b5829ab5308ee5bf4be6588c35",
+  "changelog": "Primera versión nativa para iPhone (iOS 17.0+): inicio personalizado, búsqueda con sugerencias, reproducción en segundo plano, letras sincronizadas LRCLIB, descargas offline en Archivos, favoritos y listas."
+}

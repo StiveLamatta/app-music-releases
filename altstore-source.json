@@ -1,0 +1,35 @@
+{
+  "name": "App Music iOS",
+  "identifier": "pe.appmusic.ios.source",
+  "subtitle": "Reproductor de música personal para iPhone, sin anuncios y en español.",
+  "iconURL": "https://raw.githubusercontent.com/StiveLamatta/app-music-releases/main/ios-icon.png",
+  "tintColor": "#1DB954",
+  "apps": [
+    {
+      "name": "App Music",
+      "bundleIdentifier": "pe.appmusic.ios",
+      "developerName": "StiveLamatta",
+      "subtitle": "Música sin anuncios, letras sincronizadas y descargas offline",
+      "localizedDescription": "Reproductor de música nativo para iOS con búsqueda en YouTube Music, reproducción en segundo plano, descargas .m4a visibles en la app Archivos, letras sincronizadas con LRCLIB, favoritos y listas.",
+      "iconURL": "https://raw.githubusercontent.com/StiveLamatta/app-music-releases/main/ios-icon.png",
+      "tintColor": "#1DB954",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-01",
+          "localizedDescription": "Primera versión nativa para iPhone (iOS 17.0+): inicio personalizado, búsqueda con sugerencias, reproducción en segundo plano, letras sincronizadas LRCLIB, descargas offline en Archivos, favoritos y listas.",
+          "downloadURL": "https://github.com/StiveLamatta/app-music-releases/releases/download/ios-v1.0.0/AppMusic-iOS.ipa",
+          "size": 1063121,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
