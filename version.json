@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.1/AppMusic-arm64.apk",
-  "sha256": "8a7ec3fcf64066a930d482f950879594d9ba6b51aeff20f070275e366d62f80d",
-  "changelog": "Búsqueda sin sugerencias encimadas y recientes en burbujas, cierre limpio del reproductor, deslizar entre Descargas y Listas, cola con quitar a la izquierda y jalar para recargar en Inicio"
+  "versionCode": 9,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.2/AppMusic-arm64.apk",
+  "sha256": "9fdb0900c46f978334d0bea31eb7cf013dc294a35d268b9bf043c56b4c5211a0",
+  "changelog": "Botón X directo para cancelar descargas al instante y sección «Te puede interesar» con canciones sugeridas en Buscar"
 }
