@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.5.12",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.12/AppMusic-arm64.apk",
-  "sha256": "b66595b1e3ebc5a95435cd0901a4616cf3b882bb44fd32bb6fab1c8a9179466f",
-  "changelog": "El minirreproductor se mantiene visible en las listas de Inicio. Tocar la canción que ya suena abre el reproductor grande sin reiniciar ni cambiar la cola. Las barras de reproducción y descarga ya se muestran por separado. Código fuente de esta versión incluido (GPL-3.0)."
+  "versionCode": 20,
+  "versionName": "1.5.13",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.13/AppMusic-arm64.apk",
+  "sha256": "0bef67975e6710fd4db77aabe5a9363d0327ad55c80205d1e7481cc68cb2df60",
+  "changelog": "Corrección masiva de estabilidad y seguridad: arreglado el crash al borrar descargadas y pérdida de listas, bucle infinito al mantener Siguiente/Anterior, fugas de ImageLoader y candado global que congelaba la reproducción, controlador zombi y estados bloqueados, corrupción de letras \"null\", protección de cajas MP4/path traversal/yt-dlp y endurecimiento del actualizador para Android 12-15+."
 }
