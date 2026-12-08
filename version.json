@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.5.13",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.13/AppMusic-arm64.apk",
-  "sha256": "0bef67975e6710fd4db77aabe5a9363d0327ad55c80205d1e7481cc68cb2df60",
-  "changelog": "Corrección masiva de estabilidad y seguridad: arreglado el crash al borrar descargadas y pérdida de listas, bucle infinito al mantener Siguiente/Anterior, fugas de ImageLoader y candado global que congelaba la reproducción, controlador zombi y estados bloqueados, corrupción de letras \"null\", protección de cajas MP4/path traversal/yt-dlp y endurecimiento del actualizador para Android 12-15+."
+  "versionCode": 21,
+  "versionName": "1.5.14",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.14/AppMusic-arm64.apk",
+  "sha256": "fcef354fd59b6af64fa9138d7321a83f4b1dbdc604ec1cf0b88686a19b46e0a1",
+  "changelog": "Mantén presionado a cualquiera de los lados de la portada para reproducir en velocidad 2× (con vibración e indicador «2×» arriba); al soltar vuelve automáticamente a 1×."
 }
