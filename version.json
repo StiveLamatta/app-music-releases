@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.5.15",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.15/AppMusic-arm64.apk",
-  "sha256": "b9cff296403bb5901150725791ef060812a178db5ca64eeca2e555eb557039e6",
-  "changelog": "Las descargas ahora se guardan siempre visibles en Music/App Music en todos los Android 8-15 (inserción en cascada en MediaStore, MIME limpio, aviso a MediaScanner y permiso en Android 8-9) y se rescatan automáticamente las canciones que hayan quedado en la carpeta interna."
+  "versionCode": 23,
+  "versionName": "1.5.16",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.16/AppMusic-arm64.apk",
+  "sha256": "5067da4f3fe39bbe981150af876f93993b010df5440007b105f3ebfbfaa11dc9",
+  "changelog": "Ahora todas las descargas priorizan formato M4A (audio/mp4) para guardarse siempre en Music/App Music con portada y etiquetas completas en todos los Android, y cualquier contenedor antiguo no admitido en Music usa Download/App Music como respaldo público."
 }
