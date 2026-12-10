@@ -67,13 +67,22 @@ jobs:
         run: |
           git fetch origin main
           git checkout -B main origin/main
+          PREV_HIST=$(jq -c '.historial // []' version.json 2>/dev/null || echo '[]')
           jq -n \
             --argjson versionCode "$VERSION_CODE" \
             --arg versionName "$VERSION_NAME" \
             --arg apkUrl "https://github.com/StiveLamatta/app-music-releases/releases/download/v${VERSION_NAME}/AppMusic-arm64.apk" \
             --arg sha256 "$SHA256" \
             --arg changelog "$CHANGELOG" \
-            '{versionCode: $versionCode, versionName: $versionName, apkUrl: $apkUrl, sha256: $sha256, changelog: $changelog}' \
+            --argjson prevHist "$PREV_HIST" \
+            '{
+              versionCode: $versionCode,
+              versionName: $versionName,
+              apkUrl: $apkUrl,
+              sha256: $sha256,
+              changelog: $changelog,
+              historial: ([{versionCode: $versionCode, versionName: $versionName, cambios: $changelog}] + ($prevHist | map(select(.versionCode != $versionCode))))[0:30]
+            }' \
             > version.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

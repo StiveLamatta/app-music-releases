@@ -3,5 +3,92 @@
   "versionName": "1.5.16",
   "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.16/AppMusic-arm64.apk",
   "sha256": "5067da4f3fe39bbe981150af876f93993b010df5440007b105f3ebfbfaa11dc9",
-  "changelog": "Ahora todas las descargas priorizan formato M4A (audio/mp4) para guardarse siempre en Music/App Music con portada y etiquetas completas en todos los Android, y cualquier contenedor antiguo no admitido en Music usa Download/App Music como respaldo público."
+  "changelog": "Ahora todas las descargas priorizan formato M4A (audio/mp4) para guardarse siempre en Music/App Music con portada y etiquetas completas en todos los Android, y cualquier contenedor antiguo no admitido en Music usa Download/App Music como respaldo público.",
+  "historial": [
+    {
+      "versionCode": 23,
+      "versionName": "1.5.16",
+      "cambios": "Descargas priorizan formato M4A (audio/mp4) para guardarse siempre en Music/App Music con portada y etiquetas completas en todos los Android."
+    },
+    {
+      "versionCode": 22,
+      "versionName": "1.5.15",
+      "cambios": "Descargas visibles en Music/App Music en Android 8-15 (inserción en cascada en MediaStore, MIME limpio, aviso a MediaScanner, permiso en Android 8-9) y rescate automático de canciones atrapadas en carpeta interna."
+    },
+    {
+      "versionCode": 21,
+      "versionName": "1.5.14",
+      "cambios": "Reproducción en velocidad 2× al mantener presionado a los lados de la portada (con vibración e indicador «2×» arriba); al soltar vuelve a 1×."
+    },
+    {
+      "versionCode": 20,
+      "versionName": "1.5.13",
+      "cambios": "Corrección masiva de crashes, cuelgues y seguridad: borrado de descargadas en IO, @Upsert sin borrar listas, fin del bucle infinito al mantener Siguiente/Anterior, fin de fugas de ImageLoader, desbloqueo del candado de descargas, letras sin \"null\" y endurecimiento de MP4/actualizador."
+    },
+    {
+      "versionCode": 19,
+      "versionName": "1.5.12",
+      "cambios": "Minirreproductor visible en listas de Inicio, tocar la canción actual abre el reproductor grande sin reiniciar ni cambiar la cola y barras de reproducción y descarga separadas."
+    },
+    {
+      "versionCode": 18,
+      "versionName": "1.5.11",
+      "cambios": "APK mucho más liviano (85 MB → 22 MB) con R8 y sin FFmpeg, etiquetador propio en Kotlin para m4a/mp3 con portada y letras, y arranque más rápido."
+    },
+    {
+      "versionCode": 17,
+      "versionName": "1.5.10",
+      "cambios": "Controles adaptados a pantallas angostas, tocar cualquier canción abre «Reproduciendo» e indicador animado de canción sonando en listas y cola."
+    },
+    {
+      "versionCode": 16,
+      "versionName": "1.5.9",
+      "cambios": "Letras más sincronizadas con ajuste ±0,5 s, saltos ±10 s, mantener Anterior/Siguiente para adelantar/rebobinar y cerrar letra deslizando a la izquierda."
+    },
+    {
+      "versionCode": 15,
+      "versionName": "1.5.8",
+      "cambios": "Inicio infinito desde YouTube Music, sección Explorar por géneros y estados de ánimo, radio automática al final de la cola y panel de letra renovado."
+    },
+    {
+      "versionCode": 14,
+      "versionName": "1.5.7",
+      "cambios": "Actualizaciones más rápidas en paralelo, instalador del sistema con barra «Instalando…», cola reordenable sin saltos y portadas en alta definición."
+    },
+    {
+      "versionCode": 13,
+      "versionName": "1.5.6",
+      "cambios": "Selección de géneros favoritos en Inicio, portadas HD y actualizador más claro."
+    },
+    {
+      "versionCode": 12,
+      "versionName": "1.5.5",
+      "cambios": "Opciones «No me gusta», «No recomendar artista», sección «Tus gustos» y aviso silencioso de nueva versión al abrir."
+    },
+    {
+      "versionCode": 11,
+      "versionName": "1.5.4",
+      "cambios": "Pestaña Historial en Biblioteca, aviso «Preparando…» fijo sin mover la barra, botón × en la barra mini y menú al mantener presionado sobre cualquier canción."
+    },
+    {
+      "versionCode": 10,
+      "versionName": "1.5.3",
+      "cambios": "Descargas aceleradas por bloques en paralelo (anti-throttling), portada/letra en paralelo y 2 descargas simultáneas."
+    },
+    {
+      "versionCode": 9,
+      "versionName": "1.5.2",
+      "cambios": "Botón × directo para cancelar descargas y sugerencias «Te puede interesar» en Buscar."
+    },
+    {
+      "versionCode": 8,
+      "versionName": "1.5.1",
+      "cambios": "Biblioteca deslizable, búsquedas recientes en burbujas, pull-to-refresh en Inicio y cierre suave del reproductor."
+    },
+    {
+      "versionCode": 7,
+      "versionName": "1.5.0",
+      "cambios": "Descargas pausables/reanudables, letras offline, carpeta pública Music/App Music, Favoritos, compartir canciones/APK, gestos y nuevo icono."
+    }
+  ]
 }
