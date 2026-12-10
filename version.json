@@ -1,10 +1,15 @@
 {
-  "versionCode": 23,
-  "versionName": "1.5.16",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.16/AppMusic-arm64.apk",
-  "sha256": "5067da4f3fe39bbe981150af876f93993b010df5440007b105f3ebfbfaa11dc9",
-  "changelog": "Ahora todas las descargas priorizan formato M4A (audio/mp4) para guardarse siempre en Music/App Music con portada y etiquetas completas en todos los Android, y cualquier contenedor antiguo no admitido en Music usa Download/App Music como respaldo público.",
+  "versionCode": 24,
+  "versionName": "1.5.17",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.17/AppMusic-arm64.apk",
+  "sha256": "3f805a1430efc2ae4e02096ff73df95facb20124bbbd7182fd91952171001293",
+  "changelog": "Estabilidad ante cortes de red (6 reintentos de ExoPlayer, recuperación en 2 pasos con espera, protección contra crashes de Rhino/NewPipe/IPC, feed de Inicio que no pierde el scroll y botón Reintentar) e historial acumulado en el aviso de actualización al saltar varias versiones.",
   "historial": [
+    {
+      "versionCode": 24,
+      "versionName": "1.5.17",
+      "cambios": "Estabilidad ante cortes de red (6 reintentos de ExoPlayer, recuperación en 2 pasos con espera, protección contra crashes de Rhino/NewPipe/IPC, feed de Inicio que no pierde el scroll y botón Reintentar) e historial acumulado en el aviso de actualización al saltar varias versiones."
+    },
     {
       "versionCode": 23,
       "versionName": "1.5.16",
