@@ -1,10 +1,15 @@
 {
-  "versionCode": 24,
-  "versionName": "1.5.17",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.17/AppMusic-arm64.apk",
-  "sha256": "3f805a1430efc2ae4e02096ff73df95facb20124bbbd7182fd91952171001293",
-  "changelog": "Estabilidad ante cortes de red (6 reintentos de ExoPlayer, recuperación en 2 pasos con espera, protección contra crashes de Rhino/NewPipe/IPC, feed de Inicio que no pierde el scroll y botón Reintentar) e historial acumulado en el aviso de actualización al saltar varias versiones.",
+  "versionCode": 25,
+  "versionName": "1.5.18",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.18/AppMusic-arm64.apk",
+  "sha256": "179aaffbda27cc6f4de7428e3e9fa5270a2e4c9dddab6b570e66c404c2f1afee",
+  "changelog": "Tocar el nombre del artista/grupo abre su feed completo con todas sus canciones; al abrir la app aparece la última canción reproducida lista para continuar; nueva sección Configuración con 4 estilos de feed (Actual clásico, Spotify 2×4, Editorial y Selección rápida); y cada canción en Favoritos impulsa positivamente a su artista en las recomendaciones.",
   "historial": [
+    {
+      "versionCode": 25,
+      "versionName": "1.5.18",
+      "cambios": "Tocar el nombre del artista/grupo abre su feed completo con todas sus canciones; al abrir la app aparece la última canción reproducida lista para continuar; nueva sección Configuración con 4 estilos de feed (Actual clásico, Spotify 2×4, Editorial y Selección rápida); y cada canción en Favoritos impulsa positivamente a su artista en las recomendaciones."
+    },
     {
       "versionCode": 24,
       "versionName": "1.5.17",
