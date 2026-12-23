@@ -1,10 +1,15 @@
 {
-  "versionCode": 25,
-  "versionName": "1.5.18",
-  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.18/AppMusic-arm64.apk",
-  "sha256": "179aaffbda27cc6f4de7428e3e9fa5270a2e4c9dddab6b570e66c404c2f1afee",
-  "changelog": "Tocar el nombre del artista/grupo abre su feed completo con todas sus canciones; al abrir la app aparece la última canción reproducida lista para continuar; nueva sección Configuración con 4 estilos de feed (Actual clásico, Spotify 2×4, Editorial y Selección rápida); y cada canción en Favoritos impulsa positivamente a su artista en las recomendaciones.",
+  "versionCode": 26,
+  "versionName": "1.5.19",
+  "apkUrl": "https://github.com/StiveLamatta/app-music-releases/releases/download/v1.5.19/AppMusic-arm64.apk",
+  "sha256": "fe458218c3515f8b201ca04b1fce90805fba5aae8385301140b6c859613cccb9",
+  "changelog": "Corregido el problema de «Sin canciones» al abrir artistas con canal autogenerado (- Topic): ahora se prioriza el canal oficial, se limpia el sufijo «- Topic» y siempre se muestran todas sus canciones junto con sus álbumes y radio relacionada.",
   "historial": [
+    {
+      "versionCode": 26,
+      "versionName": "1.5.19",
+      "cambios": "Corregido el problema de «Sin canciones» al abrir artistas con canal autogenerado (- Topic): ahora se prioriza el canal oficial, se limpia el sufijo «- Topic» y siempre se muestran todas sus canciones junto con sus álbumes y radio relacionada."
+    },
     {
       "versionCode": 25,
       "versionName": "1.5.18",
